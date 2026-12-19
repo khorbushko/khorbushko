@@ -25,14 +25,26 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://yomoriapp.github.io"><img src="assets/yomori.png" alt="Yomori banner with the app icon" width="100%"></a>
+      <br><b><a href="https://yomoriapp.github.io">Yomori</a></b> · iPhone · 2026
+      <br>A calm, modern manga reader: discover series, keep a library and read chapters offline.
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/khorbushko/DevForge"><img src="assets/devforge.png" alt="DevForge window with a formatted JSON tree" width="100%"></a>
       <br><b><a href="https://github.com/khorbushko/DevForge">DevForge</a></b> · Swift · 2026
       <br>Lightweight developer utilities for macOS, including JSON and JWT inspectors. In progress.
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/khorbushko/Hush"><img src="assets/hush.png" alt="Hush logo" width="100%"></a>
       <br><b><a href="https://github.com/khorbushko/Hush">Hush</a></b> · Swift · 2026
       <br>Menu-bar ambient mixer for macOS: combine sounds, save presets, set a sleep timer.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://gzd3.github.io"><img src="assets/coffee-mania.png" alt="Coffee Mania dashboard and app icon" width="100%"></a>
+      <br><b><a href="https://gzd3.github.io">Coffee Mania</a></b> · iPhone · 2023
+      <br>Tracks your caffeine intake and helps you balance your daily energy levels.
     </td>
   </tr>
   <tr>
@@ -42,18 +54,19 @@
       <br>macOS app for painless testing of push notifications through APNs over HTTP/2.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/khorbushko/Sphere360"><img src="assets/sphere360.svg" alt="Sphere360 cover: a landscape wrapped around a sphere" width="100%"></a>
+      <a href="https://apps.apple.com/us/app/roxypenguin-vocabulary-builder/id1246985501"><img src="assets/roxypenguin.png" alt="RoxyPenguin icon and a mini-game" width="100%"></a>
+      <br><b><a href="https://apps.apple.com/us/app/roxypenguin-vocabulary-builder/id1246985501">RoxyPenguin</a></b> · iOS · 2017
+      <br>Vocabulary builder with a built-in dictionary, flashcards, stickers and mini-games.
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <a href="https://github.com/khorbushko/Sphere360"><img src="assets/sphere360.svg" alt="Sphere360 cover: a landscape wrapped around a sphere" width="50%"></a>
       <br><b><a href="https://github.com/khorbushko/Sphere360">Sphere360</a></b> · Objective-C · 2014
       <br>Player for 360° panorama photos and videos. My most starred repo.
     </td>
   </tr>
 </table>
-
-## Apps
-
-- [**Yomori**](https://yomoriapp.github.io): a calm, modern manga reader for iPhone with offline chapters
-- [**Coffee Mania**](https://gzd3.github.io): tracks your caffeine intake and daily energy levels
-- [**RoxyPenguin**](https://apps.apple.com/us/app/roxypenguin-vocabulary-builder/id1246985501): vocabulary builder with flashcards, stickers and mini-games
 
 ## More open source
 
