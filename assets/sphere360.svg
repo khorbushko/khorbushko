@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" role="img" aria-label="Sphere360">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2f6fb5"/>
+      <stop offset="1" stop-color="#bfe0f2"/>
+    </linearGradient>
+    <radialGradient id="shade" cx="0.36" cy="0.3" r="0.75">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.35"/>
+      <stop offset="0.55" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0b2138" stop-opacity="0.55"/>
+    </radialGradient>
+    <clipPath id="ball"><circle cx="400" cy="200" r="120"/></clipPath>
+  </defs>
+  <rect width="800" height="480" rx="24" fill="#f6f8fa"/>
+  <g clip-path="url(#ball)">
+    <rect x="280" y="80" width="240" height="240" fill="url(#sky)"/>
+    <path d="M280 222 L322 172 L352 204 L398 142 L446 208 L474 180 L520 226 V320 H280Z" fill="#45688a"/>
+    <path d="M280 250 Q340 214 400 240 T520 232 V320 H280Z" fill="#3f7d58"/>
+    <path d="M280 284 Q350 256 420 276 T520 268 V320 H280Z" fill="#2c5f43"/>
+    <g fill="none" stroke="#fff" stroke-opacity="0.45" stroke-width="1.5"><ellipse cx="400" cy="298.8" rx="60.0" ry="18.5"/><ellipse cx="400" cy="257.1" rx="103.9" ry="32.1"/><ellipse cx="400" cy="200.0" rx="120.0" ry="37.1"/><ellipse cx="400" cy="142.9" rx="103.9" ry="32.1"/><ellipse cx="400" cy="101.2" rx="60.0" ry="18.5"/><ellipse cx="400" cy="200" rx="41.0" ry="120"/><ellipse cx="400" cy="200" rx="91.9" ry="120"/><ellipse cx="400" cy="200" rx="118.2" ry="120"/></g>
+    <circle cx="400" cy="200" r="120" fill="url(#shade)"/>
+  </g>
+  <text x="400" y="418" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="76" font-weight="300" fill="#1f2328">sphere360</text>
+</svg>
