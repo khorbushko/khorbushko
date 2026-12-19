@@ -18,7 +18,7 @@
 - 📱 I build mobile apps, mainly for iOS, and small macOS tools that fix my own daily annoyances
 - 🏛️ I care about software design, technical architecture and clean code
 - 🔌 Off the main path I explore embedded (Raspberry Pi Pico, Arduino, BeagleBone), Flutter, Unity and OpenSCAD
-- 📚 I'm also a translator and tech editor at [fabulabook.com](https://fabulabook.com)
+- 📚 I'm also a translator at [Fabula](https://fabulabook.com) and [ArtHuss](https://www.arthuss.com.ua), and a tech editor
 
 ## Featured projects
 
