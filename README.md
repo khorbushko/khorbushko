@@ -13,6 +13,10 @@
   <a href="https://khorbushko.github.io/contact/">Contact</a>
 </p>
 
+<p align="center">
+  <a href="https://stackoverflow.com/users/2012219"><img src="https://img.shields.io/stackexchange/stackoverflow/r/2012219?style=for-the-badge&logo=stackoverflow&logoColor=white&label=Stack%20Overflow%20reputation&color=F58025" alt="Stack Overflow reputation"></a>
+</p>
+
 ## About me
 
 - 📱 I build mobile apps, mainly for iOS, and small macOS tools that fix my own daily annoyances
