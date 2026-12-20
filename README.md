@@ -2,7 +2,8 @@
 
 <p align="center">
   <b>iOS &amp; macOS engineer</b> from Lviv, Ukraine 🇺🇦<br>
-  <i>I like coding, love it when development is done right.</i>
+  <i>I like coding, love it when development is done right.</i><br>
+  <i>Always up for trying something new and solving interesting, hard tasks.</i>
 </p>
 
 <p align="center">
@@ -83,13 +84,26 @@
 
 ## Toolbox
 
+**Languages and frameworks**
+
 ![Swift](https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white)
 ![SwiftUI](https://img.shields.io/badge/SwiftUI-0A66C2?logo=swift&logoColor=white)
 ![Combine](https://img.shields.io/badge/Combine-5E5CE6)
 ![Objective-C](https://img.shields.io/badge/Objective--C-438EFF)
-![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
+![Java](https://img.shields.io/badge/Java-E76F00?logo=openjdk&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+
+**Tools and hardware**
+
+![Xcode](https://img.shields.io/badge/Xcode-147EFB?logo=xcode&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?logo=androidstudio&logoColor=black)
+![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-007ACC)
+![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00878F?logo=arduino&logoColor=white)
 ![Raspberry Pi Pico](https://img.shields.io/badge/Raspberry%20Pi%20Pico-A22846?logo=raspberrypi&logoColor=white)
 
