@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Kyryl 👋</h1>
+<h1 align="center">Hi, I'm Kyryl <img src="assets/chip.svg" alt="" width="32"></h1>
 
 <p align="center">
   <b>iOS &amp; macOS engineer</b> from Lviv, Ukraine 🇺🇦<br>
