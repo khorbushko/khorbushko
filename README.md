@@ -110,11 +110,11 @@
 ## Latest from the blog
 
 <!-- BLOG-POST-LIST:START -->
+- [BLE on Raspberry Pi Pico 2 W - from zero to hero](https://khorbushko.github.io/article/2026/12/20/ble-on-raspberry-pi-pico-2-w.html)
 - [OpenSCAD - look closer](https://khorbushko.github.io/article/2026/12/19/parametric-case-with-openscad.html)
 - [RSA - closer look](https://khorbushko.github.io/article/2026/04/24/rsa-deeper-view.html)
 - [Visualise anything with SwiftUI Charts](https://khorbushko.github.io/article/2026/01/18/custom-indicator.html)
 - [Do job silently](https://khorbushko.github.io/article/2025/10/09/do-job-silently.html)
-- [Knowledge is our power](https://khorbushko.github.io/article/2025/09/19/knowledge-is-our-power.html)
 <!-- BLOG-POST-LIST:END -->
 
 [All articles →](https://khorbushko.github.io)
