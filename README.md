@@ -110,11 +110,11 @@
 ## Latest from the blog
 
 <!-- BLOG-POST-LIST:START -->
+- [O llama!](https://khorbushko.github.io/article/2026/12/26/o-llama.html)
+- [Achievement unlocked - now in Flutter](https://khorbushko.github.io/article/2026/12/23/achievement-animation-in-flutter.html)
 - [Achievement unlocked - celebration animation in SwiftUI](https://khorbushko.github.io/article/2026/12/22/achievement-animation.html)
+- [Coffee that spills - liquid animation in SwiftUI](https://khorbushko.github.io/article/2026/12/22/liquid-animation.html)
 - [Draw in the canvas - do we really need this?](https://khorbushko.github.io/article/2026/12/21/draw-in-the-canvas.html)
-- [BLE on Raspberry Pi Pico 2 W - from zero to hero](https://khorbushko.github.io/article/2026/12/20/ble-on-raspberry-pi-pico-2-w.html)
-- [OpenSCAD - look closer](https://khorbushko.github.io/article/2026/12/19/parametric-case-with-openscad.html)
-- [RSA - closer look](https://khorbushko.github.io/article/2026/04/24/rsa-deeper-view.html)
 <!-- BLOG-POST-LIST:END -->
 
 [All articles →](https://khorbushko.github.io)
